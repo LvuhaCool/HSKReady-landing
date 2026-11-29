@@ -9,6 +9,9 @@
 
     display: flex;
     column-gap: 300px;
+
+    border-radius: 8px;
+    box-shadow: 1px 6px 2px 0 rgba(231, 225, 208, 50);
 }
 
 .logo {
@@ -20,7 +23,7 @@
 
 .navigation {
     display: flex;
-    column-gap: 200px;
+    column-gap: 175px;
 
     padding-top: 16px;
 }
@@ -58,7 +61,7 @@
 }
 
 .CTAWrapper {
-    padding-left: 123px;
+    padding-left: 200px;
 }
 
 /* --- Адаптивность --- */
