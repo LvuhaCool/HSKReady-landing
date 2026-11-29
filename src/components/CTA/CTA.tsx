@@ -30,7 +30,7 @@ function CTA() {
     <section className={styles.CTA}>
       <div className={styles.description}>
         <h1 className={styles.descriptionHeading}>Learn characters easily</h1>
-        <p className={styles.descriptionText}>
+        <p className={`long-text ${styles.descriptionText}`}>
           Our science-backed system lets you memorize chinese hyerogliphs as
           easy as possible. In just 15–20 minutes a day you will stop blanking
           when seeing chinese texts. The app has an easy-to-follow learning

@@ -31,3 +31,31 @@ html {
 body {
     background-color: var(--body-bg-color);
 }
+
+.long-text {
+    font-size: 18px;
+    font-weight: 400;
+    font-family: var(--inter-font-family);
+    color: var(--regular-black-color);
+    line-height: 26px;
+}
+
+.inTextBold {
+    font-size: 25px;
+    font-weight: 700;
+    color: var(--accent-black-color);
+    text-shadow: 0.5px 0.5px 0.3px var(--accent-black-color);
+}
+
+.inTextLink {
+    font-size: 22px;
+    font-weight: 500;
+    color: var(--main-red-color);
+    text-decoration: none;
+    cursor: pointer;
+    transition: color 0.3s linear;
+}
+
+.inTextLink:hover {
+    color: var(--shadow-red-color);
+}

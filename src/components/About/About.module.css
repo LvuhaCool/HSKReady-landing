@@ -1,6 +1,6 @@
 .wrapper {
     margin-top: 300px;
-    margin-bottom: 300px;
+    padding-bottom: 32px;
 }
 
 .heading {
@@ -10,4 +10,24 @@
     font-weight: 600;
     font-family: var(--inter-font-family);
     color: var(--accent-black-color);
+}
+
+.contentWrapper {
+    margin-top: 60px;
+    padding-left: 100px;
+    padding-right: 100px;
+
+    display: flex;
+    flex-direction: column;
+}
+
+.description {
+    display: flex;
+    flex-direction: column;
+    row-gap: 45px;
+}
+
+.description p {
+    font-size: 21px;
+    line-height: 32px;
 }

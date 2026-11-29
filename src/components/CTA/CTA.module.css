@@ -22,12 +22,6 @@
 .descriptionText {
     margin-top: 30px;
     width: 600px;
-
-    font-size: 18px;
-    font-weight: 400;
-    font-family: var(--inter-font-family);
-    color: var(--regular-black-color);
-    line-height: 26px;
 }
 
 .CTAButton {
