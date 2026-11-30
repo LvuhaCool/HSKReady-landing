@@ -9,6 +9,21 @@ const fadeUpAnimation: MotionProps = {
   transition: { duration: 0.6, ease: "easeOut" },
 };
 
+const childrenUp = ["学", "想", "觉", "意", "开", "会", "题", "难", "用", "经"];
+
+const childrenDown = [
+  "变",
+  "解",
+  "决",
+  "感",
+  "情",
+  "相",
+  "认",
+  "为",
+  "常",
+  "特",
+];
+
 function About() {
   return (
     <div className={styles.wrapper}>

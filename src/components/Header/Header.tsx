@@ -16,8 +16,10 @@ function Header() {
     <header className={styles.header}>
       <p className={styles.logo}>HSKReady</p>
       <nav className={styles.navigation}>
-        {navigationLinks.map((link) => (
-          <a href={link.href}>{link.text}</a>
+        {navigationLinks.map((link, index) => (
+          <a key={index} href={link.href}>
+            {link.text}
+          </a>
         ))}
       </nav>
       <div className={styles.CTAWrapper}>
