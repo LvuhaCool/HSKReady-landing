@@ -1,5 +1,5 @@
 .wrapper {
-    margin-top: 300px;
+    margin-top: 150px;
     padding-bottom: 32px;
 }
 
@@ -20,12 +20,14 @@
 
     display: flex;
     flex-direction: column;
+    align-items: center;
 }
 
 .description {
     display: flex;
     flex-direction: column;
-    row-gap: 45px;
+    row-gap: 25px;
+    width: 80%;
 }
 
 .description p {

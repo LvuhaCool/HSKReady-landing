@@ -42,7 +42,7 @@ body {
 
 .inTextBold {
     font-size: 25px;
-    font-weight: 700;
+    font-weight: 600;
     color: var(--accent-black-color);
     text-shadow: 0.5px 0.5px 0.3px var(--accent-black-color);
 }
